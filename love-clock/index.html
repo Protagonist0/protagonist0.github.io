@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d20"><meta name="description" content="A little corner of the universe, made just for you.">
+<title>Love clock · Our Little Universe ♡</title>
+<script>
+ // Set before the first paint, even if the page scripts or photos load slowly.
+ document.documentElement.classList.add('chapter-pending');
+ window.chapterFallback=setTimeout(()=>document.documentElement.classList.remove('chapter-pending'),4000);
+</script>
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/story.css">
+<link rel="stylesheet" href="/donya.css">
+<link rel="stylesheet" href="/pages.css">
+<script defer src="/chapters.js"></script>
+<script defer src="/story.js"></script>
+<script defer src="/sky.js"></script>
+<script defer src="/reasons.js"></script>
+<script defer src="/donya.js"></script>
+</head>
+<body data-chapter="clock"><canvas id="sky" aria-hidden="true"></canvas>
+<nav><a class="brand" href="/"><span class="brand-mark">☾</span> our little universe</a><div class="navlinks"><a href="/letters/">Letters</a><a href="/memories/">Memories</a><a href="/garden/">Garden</a><button id="explore">Explore ✧</button></div></nav>
+<main id="top"><section class="section centered" id="clock">
+<span class="tiny">Time together</span>
+<h2>Since the day <em>we became us.</em></h2>
+<div class="memory-stage">
+<ol class="our-path">
+<li><span aria-hidden="true">✧</span><time datetime="2026-08-10">10 August 2026</time><em>We met</em></li>
+<li><span aria-hidden="true">♡</span><time datetime="2026-09">Mid-September 2026</time><em>I fell for you</em></li>
+<li><span aria-hidden="true">♥</span><time datetime="2026-11-06">6 November 2026</time><em>We made it official</em></li>
+</ol>
+<div class="together"><p id="since">Together since 6 November 2026</p>
+<div class="clockface" role="timer" aria-label="Time together"><div><strong>00</strong><span>Days</span></div><div><strong>00</strong><span>Hours</span></div><div><strong>00</strong><span>Minutes</span></div><div><strong>00</strong><span>Seconds</span></div></div></div>
+<div class="memory-scene" hidden><div class="date-orb"><b aria-hidden="true">✧</b><strong>10 August</strong><small>2026</small><em>We met</em></div><div class="memory-notes"><p><span>That night, we texted for the first time.</span></p><p><span>You were so goofy, Donya.</span></p><p><span>I couldn’t stop smiling at my screen.</span></p><p><span>I’ll never forget our first conversation.</span></p></div></div>
+<div class="memory-scene" hidden><div class="date-orb"><b aria-hidden="true">♡</b><strong>Mid-September</strong><small>2026</small><em>I fell for you</em></div><div class="memory-notes"><p><span>I started waiting to hear your voice.</span></p><p><span>You let me be silly with you.</span></p><p><span>Even when my words got tangled, you listened.</span></p><p><span>Little by little, I fell for you.</span></p></div></div>
+<div class="memory-scene" hidden><div class="date-orb"><b aria-hidden="true">♥</b><strong>6 November</strong><small>2026</small><em>We made it official</em></div><div class="memory-notes"><p><span>You said you felt the same way.</span></p><p><span>I tried so hard to sound calm.</span></p><p><span>Inside, I was jumping for joy.</span></p><p><span>We were finally us, Donya.</span></p></div></div>
+</div>
+<button type="button" class="linklike" id="memory-toggle">Skip to the clock →</button>
+</section></main>
+<nav class="pager" aria-label="Chapter navigation"><a rel="prev" href="/donya-in-stars/"><span>←</span> Donya in stars</a>
+ <button class="chapters" aria-label="All chapters" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><rect width="6" height="6" rx="1.5"/><rect x="10" width="6" height="6" rx="1.5"/><rect y="10" width="6" height="6" rx="1.5"/><rect x="10" y="10" width="6" height="6" rx="1.5"/></svg><span>All chapters</span></button>
+ <a rel="next" href="/letters/">Love letters <span>→</span></a></nav>
+<footer class="footer"><button class="linklike" id="customize">Personalize this device</button><br>Made with love by Jithin for Donya. <b>♡</b> &nbsp; Our little universe.</footer>
+<dialog class="storymodal" id="story"><button class="close" aria-label="Close">×</button><div id="inside"></div></dialog></body></html>

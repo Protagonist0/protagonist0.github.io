@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d20"><meta name="description" content="A little corner of the universe, made just for you.">
+<title>Hold my hand · Our Little Universe ♡</title>
+<script>
+ // Set before the first paint, even if the page scripts or photos load slowly.
+ document.documentElement.classList.add('chapter-pending');
+ window.chapterFallback=setTimeout(()=>document.documentElement.classList.remove('chapter-pending'),4000);
+</script>
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/story.css">
+<link rel="stylesheet" href="/donya.css">
+<link rel="stylesheet" href="/pages.css">
+<script defer src="/chapters.js"></script>
+<script defer src="/story.js"></script>
+<script defer src="/sky.js"></script>
+<script defer src="/reasons.js"></script>
+<script defer src="/donya.js"></script>
+</head>
+<body data-chapter="handhold"><canvas id="sky" aria-hidden="true"></canvas>
+<nav><a class="brand" href="/"><span class="brand-mark">☾</span> our little universe</a><div class="navlinks"><a href="/letters/">Letters</a><a href="/memories/">Memories</a><a href="/garden/">Garden</a><button id="explore">Explore ✧</button></div></nav>
+<main id="top"><section class="section centered" id="handhold"><span class="tiny">The moment I keep replaying</span><h2>Hold <em>my hand.</em></h2>
+<svg class="promise-art" viewBox="0 0 440 285" role="img" aria-label="A rose pink hand settling into an open ivory palm" fill="none" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<linearGradient id="softEnds"><stop stop-color="white" stop-opacity="0"/><stop offset=".2" stop-color="white"/><stop offset=".8" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+<mask id="endFade"><rect width="440" height="285" fill="url(#softEnds)"/></mask>
+<path id="roseShape" d="M450 0 Q358 36 321 80 C298 104 253 86 218 103 Q204 110 190 129 Q179 143 176 159 Q162 174 161 190 Q150 201 153 218 Q146 241 156 248 C166 255 179 226 189 218 L208 208 Q188 234 205 242 Q216 247 241 222 C286 204 308 181 335 151 Q354 132 450 94"/>
+<mask id="palmMask" maskUnits="userSpaceOnUse" x="-300" y="-200" width="1100" height="800"><rect x="-300" y="-200" width="1100" height="800" fill="white"/><use href="#roseShape" class="occlusion" fill="black" stroke="black"/></mask>
+<radialGradient id="amber"><stop stop-color="#ffb353" stop-opacity=".38"/><stop offset="1" stop-color="#ff8840" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse class="warmth" cx="220" cy="159" rx="202" ry="125" fill="url(#amber)" opacity="0"/>
+<g mask="url(#endFade)">
+<g mask="url(#palmMask)"><g class="promise-palm" stroke="#ffebc6">
+<path d="M-8 0 Q77 54 112 62 C142 68 159 49 196 57 Q217 61 242 61 L272 62 C296 64 287 91 263 93 L216 97 Q208 99 206 112 Q215 144 258 166 L292 184 Q302 200 281 203 L263 207 Q261 218 233 220 Q222 235 196 233 Q184 242 161 212 C126 181 104 166 93 138 Q87 124 -9 90"/>
+<path d="M146 84 Q166 114 206 112 M116 135 Q143 134 165 157 M210 68 Q205 78 213 87 M175 174 Q215 205 263 207 M158 187 Q182 212 233 220" opacity=".76"/>
+</g></g>
+<g class="promise-palm" stroke="#ffb3ce">
+<use href="#roseShape"/>
+<path d="M176 159 L198 135 M161 190 Q174 164 207 146 M153 218 Q161 197 177 185 L210 163 M188 219 Q211 201 246 193 M220 110 Q225 116 225 122 M174 191 Q180 191 183 196 M154 235 Q164 227 166 234" />
+<path d="M186 158 Q196 157 199 169 M182 162 Q192 161 195 173" stroke="#ffdc96"/>
+</g>
+<g class="promise-palm" stroke="#ffebc6">
+
+
+</g></g></svg>
+<p id="handWords" aria-live="polite">I still remember what it felt like to hold your hand.</p><button class="quiet" data-heart-frame id="hold">Hold here ♡</button></section></main>
+<nav class="pager" aria-label="Chapter navigation"><a rel="prev" href="/red-thread/"><span>←</span> Red thread</a>
+ <button class="chapters" aria-label="All chapters" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><rect width="6" height="6" rx="1.5"/><rect x="10" width="6" height="6" rx="1.5"/><rect y="10" width="6" height="6" rx="1.5"/><rect x="10" y="10" width="6" height="6" rx="1.5"/></svg><span>All chapters</span></button>
+ <a rel="next" href="/reasons/">100 reasons <span>→</span></a></nav>
+<footer class="footer"><button class="linklike" id="customize">Personalize this device</button><br>Made with love by Jithin for Donya. <b>♡</b> &nbsp; Our little universe.</footer>
+<dialog class="storymodal" id="story"><button class="close" aria-label="Close">×</button><div id="inside"></div></dialog></body></html>

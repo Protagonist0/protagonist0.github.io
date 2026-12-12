@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d20"><meta name="description" content="A little corner of the universe, made just for you.">
+<title>Our future · Our Little Universe ♡</title>
+<script>
+ // Set before the first paint, even if the page scripts or photos load slowly.
+ document.documentElement.classList.add('chapter-pending');
+ window.chapterFallback=setTimeout(()=>document.documentElement.classList.remove('chapter-pending'),4000);
+</script>
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/story.css">
+<link rel="stylesheet" href="/donya.css">
+<link rel="stylesheet" href="/pages.css">
+<script defer src="/chapters.js"></script>
+<script defer src="/story.js"></script>
+<script defer src="/sky.js"></script>
+<script defer src="/reasons.js"></script>
+<script defer src="/donya.js"></script>
+</head>
+<body data-chapter="future"><canvas id="sky" aria-hidden="true"></canvas>
+<nav><a class="brand" href="/"><span class="brand-mark">☾</span> our little universe</a><div class="navlinks"><a href="/letters/">Letters</a><a href="/memories/">Memories</a><a href="/garden/">Garden</a><button id="explore">Explore ✧</button></div></nav>
+<main id="top"><section class="section centered" id="future"><span class="tiny">Our future</span><h2>One day, <em>you and me.</em></h2><p>Open the curtains, babe. Imagine we’re already home.</p>
+<div class="future-window"><canvas class="morning-fog" width="900" height="400" aria-hidden="true" hidden></canvas><button class="curtain-switch" aria-expanded="false">Open the curtains ♡</button><div class="window-objects" hidden>
+<button data-object="cans" aria-label="Our two white Red Bulls"><i class="white-can"></i><i class="white-can"></i><small>Our drinks</small></button>
+<button data-object="phone"><i class="future-phone">Call ended</i><small>My phone</small></button>
+<button data-object="jacket"><i class="future-jacket">🧥</i><small>Your jacket</small></button>
+</div><button class="sill-camera" type="button" aria-label="Take our mountain photo">📷 Take photo</button><output class="shot-count" aria-live="polite"></output></div>
+<p class="future-note" id="window-note" aria-live="polite"></p>
+<div class="morning-story" hidden>
+<p>Draw on the mist with your finger or mouse.</p><button class="quiet" data-heart-frame id="draw-for-us">Draw a heart for us ♡</button>
+<div id="morning-choices" hidden><h3>How shall we spend our morning?</h3><div class="future-choices"><button data-morning="sunrise">Go see the sunrise</button><button data-morning="sleep">Five more minutes</button><button data-morning="drinks">Red Bull first</button></div><p id="morning-reply" aria-live="polite"></p></div>
+</div><figure class="mountain-print" hidden><canvas width="900" height="500" role="img" aria-label="Our first mountain trip. Date: we’ll fill this in together."></canvas><figcaption>Our first mountain trip.<br><em>Date: we’ll fill this in together.</em></figcaption><a download="our-first-mountain-morning.png">Save our photo ♡</a></figure>
+
+<button class="hamburg-ticket" aria-expanded="false"><small>ONE WAY · TWO WINDOW SEATS</small><strong>Hamburg ♡</strong><span>Start our first day together →</span></button>
+<div class="arrival" hidden><p>I spot you on the platform. What do we do first?</p><div class="future-choices"><button data-date="walk">Take a walk</button><button data-date="food">Find some food</button><button data-date="hug">Stay and hug</button></div><p id="arrival-note" aria-live="polite"></p></div>
+<h3>Your turn to dream</h3><p>One day, when we finally live close enough, I want us to…</p>
+<div class="future-choices dream-picks"><button data-dream="watch the sunrise together.">Watch the sunrise</button><button data-dream="dance in our kitchen.">Dance in our kitchen</button></div>
+<form class="future-dream"><label for="dream-ending">Or finish the sentence your way</label><input id="dream-ending" maxlength="240" required><button class="primary">Save my dream ♡</button></form>
+<p id="our-dream" aria-live="polite"></p>
+<details class="future-plans"><summary>Our date ideas</summary><div class="plans"></div><div id="picked" aria-live="polite" class="hint"></div><button type="button" class="quiet" id="replay-dates" hidden>Play our three dates ♡</button></details>
+<dialog class="date-film" aria-label="Our three dates"><button type="button" class="close" aria-label="Close date film">×</button><video preload="none" playsinline muted aria-label="A meteor shower, Sunday breakfast and our first amusement park date"></video><p aria-live="polite"></p></dialog>
+</section></main>
+<nav class="pager" aria-label="Chapter navigation"><a rel="prev" href="/secret-room/"><span>←</span> Secret room</a>
+ <button class="chapters" aria-label="All chapters" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><rect width="6" height="6" rx="1.5"/><rect x="10" width="6" height="6" rx="1.5"/><rect y="10" width="6" height="6" rx="1.5"/><rect x="10" y="10" width="6" height="6" rx="1.5"/></svg><span>All chapters</span></button>
+ <a rel="next" href="/our-story/">Our story <span>→</span></a></nav>
+<footer class="footer"><button class="linklike" id="customize">Personalize this device</button><br>Made with love by Jithin for Donya. <b>♡</b> &nbsp; Our little universe.</footer>
+<dialog class="storymodal" id="story"><button class="close" aria-label="Close">×</button><div id="inside"></div></dialog></body></html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d20"><meta name="description" content="A little corner of the universe, made just for you.">
+<title>Our planet · Our Little Universe ♡</title>
+<script>
+ // Set before the first paint, even if the page scripts or photos load slowly.
+ document.documentElement.classList.add('chapter-pending');
+ window.chapterFallback=setTimeout(()=>document.documentElement.classList.remove('chapter-pending'),4000);
+</script>
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/story.css">
+<link rel="stylesheet" href="/donya.css">
+<link rel="stylesheet" href="/pages.css">
+<script defer src="/chapters.js"></script>
+<script defer src="/story.js"></script>
+<script defer src="/sky.js"></script>
+<script defer src="/reasons.js"></script>
+<script defer src="/donya.js"></script>
+</head>
+<body data-chapter="planet"><canvas id="sky" aria-hidden="true"></canvas>
+<nav><a class="brand" href="/"><span class="brand-mark">☾</span> our little universe</a><div class="navlinks"><a href="/letters/">Letters</a><a href="/memories/">Memories</a><a href="/garden/">Garden</a><button id="explore">Explore ✧</button></div></nav>
+<main id="top"><section class="section centered" id="planet"><span class="tiny">Population of two, plus a cat</span><h2>Our own <em>little planet.</em></h2><button id="world" aria-label="Turn our planet to see the next memory"><svg viewBox="0 0 520 410" aria-hidden="true"><defs><radialGradient id="pearl" cx=".28" cy=".24" r=".8"><stop stop-color="#ffddbc"/><stop offset=".42" stop-color="#ef99bc"/><stop offset=".77" stop-color="#945787"/><stop offset="1" stop-color="#331d4b"/></radialGradient><clipPath id="globe"><circle cx="260" cy="231" r="142"/></clipPath></defs><g transform="rotate(-15 260 231)" fill="none" stroke="#ecc8ea"><ellipse cx="260" cy="231" rx="239" ry="53" opacity=".6"/><ellipse cx="260" cy="231" rx="224" ry="45" stroke-width="9" opacity=".22"/></g><circle cx="260" cy="231" r="142" fill="url(#pearl)"/><g clip-path="url(#globe)"><g id="bands" fill="none" stroke="#ffe3d8" opacity=".25" transform="rotate(-15 260 231)"><path d="M60 147 Q190 201 460 147 M60 178 Q190 232 460 178 M60 250 Q190 304 460 250 M60 305 Q190 359 460 305" stroke-width="16"/><path d="M60 192 Q190 246 460 192 M60 220 Q190 274 460 220 M60 276 Q190 330 460 276" stroke-width="4"/></g></g><g transform="rotate(-15 260 231)" fill="none" stroke="#ffe3ce"><path d="M21 231a239 53 0 0 0 478 0" stroke-width="2"/><path d="M36 231a224 45 0 0 0 448 0" stroke-width="8" opacity=".46"/></g><g id="keepsake"></g><g fill="#fff0ce"><circle cx="83" cy="128" r="3"/><circle cx="440" cy="304" r="4"/><path d="M390 56l4 16 15 4-15 4-4 16-4-16-15-4 15-4zM96 313l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/></g></svg></button><p id="planetNote" aria-live="polite"></p><button class="linklike" id="turn">Turn our planet ↻</button></section></main>
+<nav class="pager" aria-label="Chapter navigation"><a rel="prev" href="/love-tree/"><span>←</span> Love tree</a>
+ <button class="chapters" aria-label="All chapters" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><rect width="6" height="6" rx="1.5"/><rect x="10" width="6" height="6" rx="1.5"/><rect y="10" width="6" height="6" rx="1.5"/><rect x="10" y="10" width="6" height="6" rx="1.5"/></svg><span>All chapters</span></button>
+ <a rel="next" href="/wish/">Make a wish <span>→</span></a></nav>
+<footer class="footer"><button class="linklike" id="customize">Personalize this device</button><br>Made with love by Jithin for Donya. <b>♡</b> &nbsp; Our little universe.</footer>
+<dialog class="storymodal" id="story"><button class="close" aria-label="Close">×</button><div id="inside"></div></dialog></body></html>

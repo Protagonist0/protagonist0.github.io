@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d20"><meta name="description" content="A little corner of the universe, made just for you.">
+<title>100 reasons · Our Little Universe ♡</title>
+<script>
+ // Set before the first paint, even if the page scripts or photos load slowly.
+ document.documentElement.classList.add('chapter-pending');
+ window.chapterFallback=setTimeout(()=>document.documentElement.classList.remove('chapter-pending'),4000);
+</script>
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/story.css">
+<link rel="stylesheet" href="/donya.css">
+<link rel="stylesheet" href="/pages.css">
+<script defer src="/chapters.js"></script>
+<script defer src="/story.js"></script>
+<script defer src="/sky.js"></script>
+<script defer src="/reasons.js"></script>
+<script defer src="/donya.js"></script>
+</head>
+<body data-chapter="stars"><canvas id="sky" aria-hidden="true"></canvas>
+<nav><a class="brand" href="/"><span class="brand-mark">☾</span> our little universe</a><div class="navlinks"><a href="/letters/">Letters</a><a href="/memories/">Memories</a><a href="/garden/">Garden</a><button id="explore">Explore ✧</button></div></nav>
+<main id="top"><section class="section" id="stars"><div class="section-heading"><div><span class="tiny">Written in the stars</span><h2>100 reasons I <em>love you.</em></h2></div><p>Six hearts, a hundred reasons. Pick a heart to start, then keep going.</p></div>
+<div class="constellation-panel"><div class="star-map" id="star-map"><svg viewBox="0 0 400 345" preserveAspectRatio="none"><path d="M200 300 C170 260 44 166 49 111 C55 40 134 29 200 100 C265 29 345 40 351 111 C356 166 230 260 200 300Z" fill="#ecacd108" stroke="#f3b2d145" stroke-dasharray="3 7" stroke-width="1.6"/><path d="M49 111 L105 54 L200 100 L295 54 L351 111 L200 300 L49 111" fill="none" stroke="#c89cce45" stroke-width="1"/></svg>
+<button class="star-node" style="left:12.25%;top:32.17%" data-star="0" aria-label="Heart one" aria-pressed="false">♡</button><button class="star-node" style="left:26.25%;top:15.65%" data-star="1" aria-label="Heart two" aria-pressed="false">♡</button><button class="star-node" style="left:50%;top:28.99%" data-star="2" aria-label="Heart three" aria-pressed="false">♡</button><button class="star-node" style="left:73.75%;top:15.65%" data-star="3" aria-label="Heart four" aria-pressed="false">♡</button><button class="star-node" style="left:87.75%;top:32.17%" data-star="4" aria-label="Heart five" aria-pressed="false">♡</button><button class="star-node" style="left:50%;top:86.96%" data-star="5" aria-label="Heart six" aria-pressed="false">♡</button></div>
+<div class="star-info" aria-live="polite"><span class="tiny" id="star-label">A little secret</span><h3 id="star-title">Pick a heart.</h3><p id="star-text">Each one holds a little love note.</p><div class="progress"><div class="track"><div class="bar" id="bar"></div></div><span id="progress-text">0 / 100 discovered</span></div><div class="reason-nav"><button class="linklike" id="prevReason" aria-label="Previous reason">←</button><button class="quiet" data-heart-frame id="nextReason">Next reason</button></div></div></div>
+</section></main>
+<nav class="pager" aria-label="Chapter navigation"><a rel="prev" href="/hold-my-hand/"><span>←</span> Hold my hand</a>
+ <button class="chapters" aria-label="All chapters" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><rect width="6" height="6" rx="1.5"/><rect x="10" width="6" height="6" rx="1.5"/><rect y="10" width="6" height="6" rx="1.5"/><rect x="10" y="10" width="6" height="6" rx="1.5"/></svg><span>All chapters</span></button>
+ <a rel="next" href="/garden/">Our garden <span>→</span></a></nav>
+<footer class="footer"><button class="linklike" id="customize">Personalize this device</button><br>Made with love by Jithin for Donya. <b>♡</b> &nbsp; Our little universe.</footer>
+<dialog class="storymodal" id="story"><button class="close" aria-label="Close">×</button><div id="inside"></div></dialog></body></html>

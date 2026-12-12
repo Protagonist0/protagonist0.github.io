@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230">
+<defs>
+ <radialGradient id="mist" cx=".5" cy=".48" r=".61">
+  <stop stop-color="#43213f"/><stop offset=".55" stop-color="#602c53"/><stop offset=".85" stop-color="#994f78"/><stop offset="1" stop-color="#ffc2dd"/>
+ </radialGradient>
+ <linearGradient id="edge" x2=".15" y2="1"><stop stop-color="#fff1ed"/><stop offset=".48" stop-color="#ed9cc4"/><stop offset="1" stop-color="#ffdbec"/></linearGradient>
+ <path id="cloud" d="M180 47 C157 14 128 5 103 19 C81 9 55 21 50 40 C25 41 13 63 20 81 C5 101 19 125 41 128 C43 147 65 156 82 154 Q91 179 121 178 Q128 195 148 197 Q162 203 180 221 Q198 203 212 197 Q232 195 239 178 Q269 179 278 154 C295 156 317 147 319 128 C341 125 355 101 340 81 C347 63 335 41 310 40 C305 21 279 9 257 19 C232 5 203 14 180 47Z"/>
+ <path id="star" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9" fill="#fff0d9"/>
+</defs>
+<use href="#cloud" fill="url(#mist)" stroke="url(#edge)" stroke-width="1.6"/>
+<g fill="none" stroke="#ffe0ed" stroke-linecap="round">
+ <path d="M60 41Q71 21 95 27M30 74Q29 61 40 55M257 28Q281 21 296 38" stroke-width="3" opacity=".5"/>
+ <path d="M104 166Q113 172 126 171M278 147Q298 148 305 134" opacity=".5"/>
+</g>
+<use href="#star" x="47" y="93"/><use href="#star" x="305" y="65"/><use href="#star" x="228" y="164"/>
+<g fill="#ffe4ea"><circle cx="65" cy="64" r="1.7"/><circle cx="319" cy="99" r="2"/><circle cx="106" cy="146" r="1.4"/><circle cx="245" cy="43" r="1.5"/></g>
+<path d="M180 184C156 167 174 160 180 170C186 160 204 167 180 184Z" fill="#ffcee5"/>
+</svg>

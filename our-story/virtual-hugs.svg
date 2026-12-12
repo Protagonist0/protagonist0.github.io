@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265" width="100%" style="overflow:visible"><style>.cat-smile{display:none}</style><defs>
+ <linearGradient id="lilac" x2=".2" y2="1"><stop stop-color="#f9f1ff"/><stop offset="1" stop-color="#b499de"/></linearGradient>
+ <linearGradient id="cream" x2=".2" y2="1"><stop stop-color="#fffced"/><stop offset="1" stop-color="#edb5a7"/></linearGradient></defs>
+ <ellipse cx="200" cy="233" rx="162" ry="16" fill="#eb91ca" opacity=".13"/>
+ <g fill="#ffdba4" font-size="20"><text x="28" y="110">✦</text><text x="338" y="45">✧</text><text x="370" y="134">✦</text><text x="116" y="26">✧</text></g>
+ <g transform="">
+ <g class="snuggle" fill="url(#lilac)" stroke="#513047" stroke-linecap="round" stroke-width="3.5">
+ <path d="M107 212C28 249 21 174 43 173S36 217 101 188Z"/>
+ <ellipse cx="127" cy="185" rx="54" ry="51"/>
+ <ellipse cx="105" cy="226" rx="24" ry="12"/><ellipse cx="157" cy="226" rx="23" ry="12"/>
+ <g class="nuzzle">
+ <path d="M65 104Q58 25 83 48L115 72Q138 65 159 72L188 49Q206 35 203 106C237 207 22 207 65 104Z"/>
+ <path fill="#fa9fb3" stroke="none" d="M78 91L77 60L102 79ZM170 79L192 60L192 90Z"/>
+ <path d="M110 77l5 8m9-10 4 9m10-10 3 8" stroke="#9678af"/>
+ <g fill="#422b43" stroke="none"><ellipse cx="112" cy="137" rx="14" ry="6" fill="#ff96ad"/><ellipse cx="186" cy="137" rx="14" ry="6" fill="#ff96ad"/>
+ <g class="cat-eyes"><ellipse cx="122" cy="119" rx="8" ry="11"/><ellipse cx="174" cy="119" rx="8" ry="11"/><circle cx="124" cy="115" r="3" fill="white"/><circle cx="176" cy="115" r="3" fill="white"/></g></g>
+ <path class="cat-smile" d="M113 122q9-12 18 0m34 0q9-12 18 0" fill="none"/>
+ <path d="M138 133q5 8 10 0q5 8 10 0" fill="none"/>
+ <path d="M88 132l-31-4m31 12-27 6" stroke-width="2"/>
+ </g></g></g><g transform="translate(400 0) scale(-1 1)">
+ <g class="snuggle" fill="url(#cream)" stroke="#513047" stroke-linecap="round" stroke-width="3.5">
+ <path d="M107 212C28 249 21 174 43 173S36 217 101 188Z"/>
+ <ellipse cx="127" cy="185" rx="54" ry="51"/>
+ <ellipse cx="105" cy="226" rx="24" ry="12"/><ellipse cx="157" cy="226" rx="23" ry="12"/>
+ <g class="nuzzle">
+ <path d="M65 104Q58 25 83 48L115 72Q138 65 159 72L188 49Q206 35 203 106C237 207 22 207 65 104Z"/>
+ <path fill="#fa9fb3" stroke="none" d="M78 91L77 60L102 79ZM170 79L192 60L192 90Z"/>
+ <path fill="#f58dad" d="M85 70Q42 43 58 89Q60 103 86 82Q117 97 112 64Q108 48 85 70Z"/><circle cx="85" cy="76" r="9" fill="#ffd8af"/>
+ <g fill="#422b43" stroke="none"><ellipse cx="112" cy="137" rx="14" ry="6" fill="#ff96ad"/><ellipse cx="186" cy="137" rx="14" ry="6" fill="#ff96ad"/>
+ <g class="cat-eyes"><ellipse cx="122" cy="119" rx="8" ry="11"/><ellipse cx="174" cy="119" rx="8" ry="11"/><circle cx="124" cy="115" r="3" fill="white"/><circle cx="176" cy="115" r="3" fill="white"/></g></g>
+ <path class="cat-smile" d="M113 122q9-12 18 0m34 0q9-12 18 0" fill="none"/>
+ <path d="M138 133q5 8 10 0q5 8 10 0" fill="none"/>
+ <path d="M88 132l-31-4m31 12-27 6" stroke-width="2"/>
+ </g></g></g>
+ <g stroke="#513047" stroke-width="3.5" stroke-linecap="round">
+ <path class="paw-left" fill="url(#lilac)" d="M105 177C116 206 187 225 188 195Q187 181 168 183L141 177"/>
+ <path class="paw-right" fill="url(#cream)" d="M295 177C284 206 213 225 212 195Q213 181 232 183L259 177"/></g>
+ <path class="cuddle-heart" fill="#ff82ae" stroke="#ffcedb" stroke-width="2" d="M200 56C144 19 190 0 200 23C210 0 256 19 200 56Z"/>
+ </svg>
